@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日复盘索引</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    min-height:100vh;
+    background:#0f0f14;
+    color:#ccc;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  .wrap { max-width:640px; margin:0 auto; padding:48px 20px 60px; }
+  .hd { display:flex; align-items:center; gap:10px; margin-bottom:6px; }
+  .hd .dot { width:10px; height:10px; border-radius:50%; background:#4CAF50; box-shadow:0 0 12px #4CAF50; }
+  h1 { font-size:20px; font-weight:700; color:#e8e8e8; }
+  .sub { color:#777; font-size:13px; margin:0 0 32px; }
+  .label { color:#666; font-size:12px; text-transform:uppercase; letter-spacing:1px; margin-bottom:12px; }
+  ul { list-style:none; }
+  li { margin-bottom:10px; }
+  a.card {
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 18px; border-radius:10px;
+    background:#181820; border:1px solid #24242e;
+    text-decoration:none; color:#ddd;
+    transition:background .15s, border-color .15s, transform .15s;
+  }
+  a.card:hover { background:#1e1e28; border-color:#3a3a48; transform:translateY(-1px); }
+  .date { font-size:15px; font-weight:600; color:#e8e8e8; font-variant-numeric:tabular-nums; }
+  .meta { display:flex; align-items:center; gap:8px; font-size:12px; color:#777; }
+  .lock { color:#8a8a99; }
+  .arrow { color:#555; font-size:16px; }
+  .note { margin-top:36px; color:#555; font-size:12px; line-height:1.7; }
+  .note b { color:#777; font-weight:500; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hd"><span class="dot"></span><h1>每日复盘</h1></div>
+  <p class="sub">实盘 vs 回测 · 偏差记录</p>
+
+  <div class="label">报告列表</div>
+  <ul>
+    <li>
+      <a class="card" href="reports/2026-12-02.html">
+        <span class="date">2026-12-02</span>
+        <span class="meta"><span class="lock">🔒 加密</span><span class="arrow">›</span></span>
+      </a>
+    </li>
+  </ul>
+
+  <p class="note">
+    每篇复盘均已加密，打开后输入密码即可查看。<br>
+    密码由站点管理员单独提供，<b>请勿在公开渠道传播</b>。
+  </p>
+</div>
+</body>
+</html>

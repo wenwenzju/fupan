@@ -1,0 +1,10 @@
+# 密码与 pagevault 配置绝不能进仓库
+.pagevault.yaml
+pagevault_password.txt
+*.key
+*.salt
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+*.swp
