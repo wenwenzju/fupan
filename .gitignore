@@ -8,3 +8,6 @@ pagevault_password.txt
 .DS_Store
 Thumbs.db
 *.swp
+
+# README 本地留存，不推送
+README.md
