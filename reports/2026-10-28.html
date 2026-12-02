@@ -904,14 +904,8 @@ window.__pv_viewers = window.__pv_viewers || {};
       var sizeSpan = document.createElement('span');
       sizeSpan.className = 'toolbar-size';
       sizeSpan.textContent = formatSize(size);
-      var dlLink = document.createElement('a');
-      dlLink.className = 'toolbar-btn';
-      dlLink.href = downloadUrl;
-      dlLink.download = fname;
-      dlLink.textContent = 'Download';
       toolbar.appendChild(nameSpan);
       toolbar.appendChild(sizeSpan);
-      toolbar.appendChild(dlLink);
       return toolbar;
     }
 
@@ -922,15 +916,10 @@ window.__pv_viewers = window.__pv_viewers || {};
       var icon = document.createElement('div');
       icon.className = 'pagevault-icon';
       icon.textContent = '\u{1F4C4}';
-      var link = document.createElement('a');
-      link.href = url;
-      link.download = fname;
-      link.textContent = 'Download ' + fname;
       var info = document.createElement('div');
       info.className = 'file-info';
       info.textContent = formatSize(size);
       wrap.appendChild(icon);
-      wrap.appendChild(link);
       wrap.appendChild(info);
       viewer.appendChild(wrap);
     }
